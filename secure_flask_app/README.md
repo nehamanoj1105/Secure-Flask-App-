@@ -1,41 +1,12 @@
-# Secure Flask Web App
+# SecureFlaskApp
 
-A secure, Dockerized Flask web application with authentication, user management, and role-based access control.
+A secure, Dockerized Flask web application with authentication, role-based access control, and modular architecture.  
+Built with best practices for deployment and security in mind.
 
 ## Features
 - Flask + Jinja2 templating
-- Authentication (Login/Registration)
-- Docker + Docker Compose
-- Secure form handling (Flask-WTF)
-- Organized structure (\`app/\`, \`templates/\`, \`static/\`)
-- Production-ready structure (Gunicorn/Nginx ready)
-
-## Project Structure
-
-secure_flask_app/
-│
-├── app/
-│   ├── __init__.py
-│   ├── routes.py
-│   ├── models.py
-│   ├── forms.py
-│   ├── utils.py
-│   ├── templates/
-│   └── static/
-│
-├── Dockerfile
-├── docker-compose.yml
-├── config.py
-├── requirements.txt
-├── run.py
-└── README.md
-
-## Running with Docker
-
-\`\`\`bash
-# Build and run the app
-sudo docker-compose up --build
-
-# Visit in your browser
-http://localhost:5000
-\`\`\`
+- User authentication (login & registration)
+- Role-based access control (RBAC)
+- Secure form handling with Flask-WTF
+- Docker + Docker Compose for easy deployment
+- Production-ready structure (Gunicorn/Nginx compatible)
